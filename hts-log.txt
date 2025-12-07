@@ -1,0 +1,39 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 07 Dec 2025 17:39:01 at https://kopenhagen.online/# +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt, en, *" https://kopenhagen.online/# -%L https://kopenhagen.online/# -O1 "C:\Users\gusta\Pictures\Kopenhagen" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:39:01	Error: 	Could not include URL list: https://kopenhagen.online/#
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/suffix-trie.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/clean-host.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/domain.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/public-suffix.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/subdomain.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/is-valid.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/is-ip.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/lib/tld-exists.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/is-valid.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:14	Error: 	"Not Found" (404) at link https://kopenhagen.online/from-host.js (from https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1)
+17:39:18	Warning: 	Found for https://kopenhagen.online/wp-admin/
+17:39:18	Warning: 	File has moved from https://kopenhagen.online/wp-admin/ to https://kopenhagen.online/wp-login.php?redirect_to=https%3A%2F%2Fkopenhagen.online%2Fwp-admin%2F&reauth=1
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/n,window.location.origin (from https://kopenhagen.online/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.33.3)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/t,window.location.origin (from https://kopenhagen.online/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.33.3)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/plugins.php (from https://kopenhagen.online/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.33.3)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/OPR/ (from https://kopenhagen.online/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.33.3)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/signals/config/ (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/t (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/e (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/signals/plugins/ (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/schema.org/ (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/t.resolvedLink (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/o (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/signals/iwl.js (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/signals/iwl.js?pixel_id= (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/r.dl (from https://connect.facebook.net/en_US/fbevents.js)
+17:39:19	Error: 	"Not Found" (404) at link https://kopenhagen.online/wp-content/plugins/pixelyoursite/dist/scripts/r.rl (from https://connect.facebook.net/en_US/fbevents.js)
+
+HTTrack Website Copier/3.49-2 mirror complete in 22 seconds : 67 links scanned, 40 files written (1897623 bytes overall) [1094869 bytes received at 49766 bytes/sec], 3753867 bytes transferred using HTTP compression in 63 files, ratio 23%, 11.1 requests per connection
+(26 errors, 2 warnings, 0 messages)
